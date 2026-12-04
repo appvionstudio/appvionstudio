@@ -17,6 +17,13 @@ Founder & CEO of **[AppVion Studio](https://appvionstudio.com/)**, a mobile app 
 - **[Attendance Management](https://appvionstudio.com/work/attendance-management/)**: offline-first class attendance with an append-only audit log.
 - All case studies: **[appvionstudio.com/work](https://appvionstudio.com/work/)**
 
+## What we build
+
+- [Kotlin Multiplatform development](https://appvionstudio.com/services/kotlin-multiplatform-development/): shared business logic for Android and iOS, native interface on each
+- [Add iOS to an existing Android app](https://appvionstudio.com/services/android-to-kotlin-multiplatform/): move the logic to shared Kotlin without a rewrite
+- [Delivery and courier apps](https://appvionstudio.com/delivery-app-development/): video proof of delivery, dispatch, live tracking, COD reconciliation
+- [Field service apps](https://appvionstudio.com/field-service-app-development/): dispatch, work orders and photo proof, offline-first
+
 ## Stack
 
 Kotlin · Kotlin Multiplatform · Jetpack Compose · Coroutines & Flow · Firebase · Supabase · WorkManager · offline-first sync
