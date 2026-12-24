@@ -10,7 +10,9 @@ The founder, Ayyaz Sajjad, writes the Android and Kotlin Multiplatform code hims
   - [How we build courier and delivery systems, with a build-cost calculator](https://appvionstudio.com/delivery-app-development/)
   - [D. Delivery case study](https://appvionstudio.com/work/d-delivery/)
 - **SnowGrid** — snow-removal dispatch for small contractors, live on Google Play.
+-   - [SnowGrid page](https://appvionstudio.com/work/snowgrid/)
 - **PropFix** — property-maintenance work orders with contractor proof and manager approval. The Android app is live on Google Play.
+-   - [PropFix page](https://appvionstudio.com/work/profix/)
 
 ## How we build
 
