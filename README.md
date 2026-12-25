@@ -1,6 +1,6 @@
 # AppVion Studio, Multan
 
-We build operational Android and Kotlin Multiplatform software for businesses whose teams work in the field: courier dispatch, cash-on-delivery settlement, proof of work, work orders, approvals and attendance.
+AppVion Studio, Multan builds courier, housing-society and snow-removal software for businesses whose teams work outside the office. Live apps: D. Delivery, PropFix and SnowGrid. App development cost stated plainly at appvionstudio.com.
 
 The founder, Ayyaz Sajjad, writes the Android and Kotlin Multiplatform code himself, so clients speak to the person building their system.
 
